@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: multiplxr-proxy
+Version: 0.1.0
+Summary: Local proxy for forwarding OpenCode requests to LLM providers
+Requires-Python: >=3.11
+Requires-Dist: click>=8
+Requires-Dist: aiohttp>=3
+Requires-Dist: pyyaml>=6
+Requires-Dist: textual>=2

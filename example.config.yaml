@@ -1,0 +1,30 @@
+# uses litellm-like config file
+
+proxy:
+  host: 127.0.0.1
+  port: 8000
+  log_level: info
+
+model_list:
+  - model_name: mistral-small-2603
+    litellm_params:
+      model: mistral/mistral-small-2603
+      api_keys:
+        - "eH*********I57O"
+        - "0v**********u7a"
+        - "a************n7"
+        - "eH**********57O"
+        - "v4*********ixaz"
+        - "VlS**********Ev"
+
+  - model_name: mistral-large-latest
+    litellm_params:
+      model: mistral/mistral-large-latest
+      api_keys:
+        - "eH*********I57O"
+        - "0v**********u7a"
+        - "a************n7"
+        - "eH**********57O"
+        - "v4*********ixaz"
+        - "VlS**********Ev"
+        

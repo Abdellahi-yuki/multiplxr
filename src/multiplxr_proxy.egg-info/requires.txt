@@ -1,0 +1,4 @@
+click>=8
+aiohttp>=3
+pyyaml>=6
+textual>=2

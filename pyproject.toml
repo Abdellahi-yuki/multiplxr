@@ -1,0 +1,17 @@
+[project]
+name = "multiplxr-proxy"
+version = "0.1.0"
+description = "Local proxy for forwarding OpenCode requests to LLM providers"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8",
+    "aiohttp>=3",
+    "pyyaml>=6",
+    "textual>=2",
+]
+
+[project.scripts]
+multiplxr-proxy = "multiplxr_proxy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
